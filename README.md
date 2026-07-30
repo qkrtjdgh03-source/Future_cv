@@ -1,6 +1,6 @@
 # 즐거움을 주고픈 개발자 박성호
 
-![alt text](image (1).png)
+![alt text](image(1).png)
 
 qkrtjdgh03@gmail.com
 
