@@ -3,6 +3,7 @@
 ![alt text](image.png)
 
  [미코짱의 정보!](https://namu.wiki/w/%EC%82%AC%EC%BF%A0%EB%9D%BC%20%EB%AF%B8%EC%BD%94)
+ 
 qkrtjdgh03@gmail.com
 
 # About me
